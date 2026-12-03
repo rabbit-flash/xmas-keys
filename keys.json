@@ -1,0 +1,8 @@
+{
+  "keys": [
+    { "key": "XMAS-SIMPLE-0001", "version": "simple" },
+    { "key": "XMAS-SIMPLE-0002", "version": "simple" },
+    { "key": "XMAS-COMPLEX-0001", "version": "complex" },
+    { "key": "XMAS-COMPLEX-0002", "version": "complex" }
+  ]
+}
